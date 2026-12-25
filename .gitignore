@@ -14,3 +14,15 @@ venv/
 
 # Editor settings
 .vscode/
+
+# Original downloaded datasets
+data/raw/
+
+# Python files
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Environment variables
+.env
